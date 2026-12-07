@@ -118,4 +118,12 @@
         android:summary="@string/cellular_security_summary"
         android:order="30"
         settings:controller="com.android.settings.network.CellularSecurityPreferenceController"/>
+
+    <Preference
+        android:fragment="com.android.settings.network.remotesupport.RemoteSupportSettings"
+        android:key="remote_support"
+        android:title="@string/remote_support_title"
+        android:summary="@string/remote_support_summary"
+        android:order="40"
+        settings:controller="com.android.settings.network.remotesupport.RemoteSupportPreferenceController"/>
 </PreferenceScreen>

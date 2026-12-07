@@ -13955,4 +13955,26 @@
     <string name="search_gesture_feature_title">Circle to Search</string>
     <!-- Summary text for press and hold nav handle OR home button to invoke Circle to Search. [CHAR LIMIT=NONE] -->
     <string name="search_gesture_feature_summary">Touch and hold the Home button or the navigation handle to search using the content on your screen.</string>
+    <!-- Remote support (hardware/radicales/remotesupport) -->
+    <string name="remote_support_title">Remote support</string>
+    <string name="remote_support_summary">Let support staff reach this device over the network</string>
+    <string name="remote_support_switch_title">Use remote support</string>
+    <string name="remote_support_switch_summary">Joins the support network and turns on network debugging (adb)</string>
+    <string name="remote_support_status_title">Status</string>
+    <string name="remote_support_status_off">Off</string>
+    <string name="remote_support_status_starting">Connecting…</string>
+    <string name="remote_support_status_connected">Connected as <xliff:g id="name">%1$s</xliff:g> (<xliff:g id="ip">%2$s</xliff:g>)</string>
+    <string name="remote_support_status_needs_login">Not signed in: check the auth key</string>
+    <string name="remote_support_authkey_title">Auth key</string>
+    <string name="remote_support_authkey_hint">tskey-auth-…</string>
+    <string name="remote_support_authkey_set">Set</string>
+    <string name="remote_support_authkey_not_set">Not set: needed before remote support can be turned on</string>
+    <string name="remote_support_authkey_clear">Clear</string>
+    <string name="remote_support_footer">While remote support is on, this device is on the support network and support staff holding the debugging key can connect to it with adb. Turn it off when support is done.</string>
+    <string name="remote_support_scan_title">Scan auth key QR code</string>
+    <string name="remote_support_scan_summary">Read the auth key from a QR code instead of typing it</string>
+    <string name="remote_support_scan_message">Hold the QR code up to the camera. Use Switch camera to try another camera; a document scanner lights its lamp, so lay a printed code on its glass.</string>
+    <string name="remote_support_scan_switch">Switch camera</string>
+    <string name="remote_support_scan_done">Auth key saved</string>
+    <string name="remote_support_scan_failed">Can\'t open the camera</string>
 </resources>
